@@ -1,0 +1,92 @@
+{
+ "version": 1,
+ "name": "망각의길3",
+ "minimap": {
+  "ref_size": [
+   693,
+   162
+  ],
+  "ref_client": [
+   2492,
+   1402
+  ],
+  "last_rect": [
+   9,
+   117,
+   702,
+   279
+  ],
+  "last_client": [
+   2492,
+   1402
+  ],
+  "last_scale": 1.0,
+  "last_score": 0.983
+ },
+ "dot": {
+  "hue": 28,
+  "hue_tol": 6,
+  "s_min": 150,
+  "v_min": 170,
+  "area": 66.5,
+  "fill_min": 0.62,
+  "ignore": []
+ },
+ "route": {
+  "points": [
+   {
+    "x": 100.0,
+    "y": 88.0,
+    "action": "up",
+    "clear": [
+     "tp_left"
+    ]
+   },
+   {
+    "x": 408.0,
+    "y": 55.0,
+    "action": "down"
+   },
+   {
+    "x": 450.0,
+    "y": 88.0,
+    "action": "turn"
+   },
+   {
+    "x": 474.0,
+    "y": 88.0,
+    "action": "up",
+    "clear": [
+     "left",
+     "right"
+    ],
+    "every": 5
+   },
+   {
+    "x": 505.0,
+    "y": 56.0,
+    "action": "down",
+    "clear": [
+     "right"
+    ],
+    "every": 5
+   }
+  ]
+ },
+ "no_up": [],
+ "tuning": {
+  "floor_tol": null,
+  "arrive_tol": 4.0,
+  "align_tol": 6.0,
+  "up_window": 16.0,
+  "down_window": 25.0,
+  "portal_tol": 1.5,
+  "portal_guard": 20.0,
+  "portal_approach": 45.0,
+  "stuck_delta": 3.0,
+  "stuck_near": 40.0,
+  "near_radius": 40.0,
+  "walk_speed": 35.0
+ },
+ "saved_at": "2026-11-14 22:52:11"
+}

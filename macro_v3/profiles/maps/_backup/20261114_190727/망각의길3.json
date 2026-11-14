@@ -1,0 +1,68 @@
+{
+  "version": 1,
+  "name": "망각의길3",
+  "minimap": {
+    "ref_size": [
+      618,
+      154
+    ],
+    "ref_client": [
+      2492,
+      1402
+    ],
+    "last_rect": [
+      2,
+      122,
+      620,
+      276
+    ],
+    "last_client": [
+      2492,
+      1402
+    ],
+    "last_scale": 1.0,
+    "last_score": 0.952
+  },
+  "dot": {
+    "hue": 28,
+    "hue_tol": 6,
+    "s_min": 150,
+    "v_min": 170,
+    "area": 66.5,
+    "fill_min": 0.57,
+    "ignore": []
+  },
+  "route": {
+    "points": [
+      {
+        "x": 428.6,
+        "y": 84.4,
+        "action": "up"
+      },
+      {
+        "x": 441.6,
+        "y": 51.9,
+        "action": "portal",
+        "land_x": 279.1,
+        "land_y": 50.1
+      },
+      {
+        "x": 59.8,
+        "y": 45.4,
+        "action": "down"
+      }
+    ]
+  },
+  "tuning": {
+    "floor_tol": null,
+    "arrive_tol": 4.0,
+    "align_tol": 6.0,
+    "portal_tol": 3.0,
+    "portal_approach": 45.0,
+    "stuck_delta": 3.0,
+    "stuck_near": 40.0,
+    "near_radius": 40.0,
+    "walk_speed": 35.0
+  },
+  "saved_at": "2026-11-14 18:53:20"
+}
